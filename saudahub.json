@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "app": {
+    "minSupportedVersion": "1.0.0"
+  },
+  "users": [
+    {
+      "serialNumber": "LTDFPPW2LK",
+      "isAllowed": true,
+      "name": "Vishrut Mac"
+    },
+    {
+      "serialNumber": "PHPRK1ANNB32ML",
+      "isAllowed": false,
+      "name": "Vishrut college"
+    },
+    {
+      "serialNumber": "PPVCP018JGA0OZ",
+      "isAllowed": true,
+      "name": "Vishrut"
+    },
+    {
+      "serialNumber": "Android",
+      "isAllowed": false,
+      "name": "Android"
+    },
+    {
+      "serialNumber": "PGATU0FWRA3C10",
+      "isAllowed": false,
+      "name": "office cabin computer"
+    },
+    {
+      "serialNumber": "/1196HL2/CNWS20076G00CM/",
+      "isAllowed": false,
+      "name": "office computer abhay"
+    },
+    {
+      "serialNumber": "0941-0335-3804-1308-3521-2580-54",
+      "isAllowed": true,
+      "name": "remote desktop nivesh"
+    }
+  ]
+}
