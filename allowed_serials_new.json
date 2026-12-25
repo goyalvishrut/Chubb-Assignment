@@ -1,7 +1,7 @@
 [
   {
     "serialNumber": "LTDFPPW2LK",
-    "isAllowed": true,
+    "isAllowed": false,
     "name": "Vishrut Mac"
   },
   {
@@ -11,7 +11,7 @@
   },
   {
     "serialNumber": "PPVCP018JGA0OZ",
-    "isAllowed": true,
+    "isAllowed": false,
     "name": "Vishrut"
   },
   {
@@ -31,7 +31,7 @@
   },
   {
     "serialNumber": "0941-0335-3804-1308-3521-2580-54",
-    "isAllowed": true,
+    "isAllowed": false,
     "name": "remote desktop nivesh"
   }
 ]
